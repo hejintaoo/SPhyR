@@ -102,18 +102,3 @@ configs/launch_multiport_strong_port_material_20260520.ps1
 
 Paths in the configuration file should be adjusted to the local locations of
 the TUHH datasets and generated CST reduced-field references.
-
-## Notes for reviewers
-
-This review package intentionally excludes large datasets, checkpoints,
-rendered figures and CST project files. It contains:
-
-1. the core SPhyR implementation;
-2. the physics-guided loss definitions;
-3. the full training/evaluation script used in the reported experiments;
-4. preprocessing and figure-generation scripts needed to trace the reported
-   results.
-
-The final public archive will replace local paths in the configuration files
-with documented placeholders and will include checksums/manifests for generated
-field-label subsets.
