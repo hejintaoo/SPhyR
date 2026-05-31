@@ -5,10 +5,6 @@ physics-guided framework for layer-resolved internal-field reconstruction in
 multilayer PCB interconnects conditioned on known geometry, ports, material
 descriptors and multi-frequency S-parameters.
 
-The code is organized for peer review. It separates the core model components
-from the full research training pipeline used to generate the manuscript
-results.
-
 ## Repository layout
 
 ```text
