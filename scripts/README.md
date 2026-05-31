@@ -13,5 +13,3 @@ logic used during the manuscript experiments. The `sphyr/` package at the root
 of the repository provides a cleaner importable view of the core architecture
 and physics-guided losses.
 
-Large datasets, CST projects, checkpoints and rendered figures are intentionally
-not included in the review code package.
