@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sphyr-review"
+version = "0.1.0"
+description = "Review-release implementation of SPhyR for physics-guided layer-resolved internal-field reconstruction."
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.1",
+    "tqdm>=4.66",
+    "matplotlib>=3.7",
+]
+
+[tool.setuptools]
+packages = ["sphyr"]
