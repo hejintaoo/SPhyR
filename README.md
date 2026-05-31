@@ -33,14 +33,6 @@ configs/
   launch_multiport_strong_port_material_20260520.ps1
                 Reported strong-constraint training configuration.
 
-figure_scripts/
-  Scripts used to reproduce representative manuscript tables and figures.
-
-tools/
-  Original manuscript analysis and figure-generation utilities retained for
-  traceability. The top-level `train_2d3d_hybrid.py` and
-  `field_label_registry.py` copies are provided so these utilities keep their
-  original import paths.
 ```
 
 ## Data
