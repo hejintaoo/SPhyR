@@ -21,11 +21,8 @@ scripts/
   train_2d3d_hybrid.py
                 Full training and evaluation pipeline used for the reported
                 experiments.
-  field_label_registry.py
-                Field-label lookup and CST reduced-field reference utilities.
   convert_tuhh_link_to_dataset3d.py
                 TUHH benchmark preprocessing utilities.
-  build_field_label_registry.py
   build_multiport_fieldlabel_expanded_index.py
   eval_checkpoint_on_manifest.py
 
