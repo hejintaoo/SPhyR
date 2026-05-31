@@ -13,7 +13,6 @@
   and evaluation script used for the manuscript experiments.
 - `scripts/eval_checkpoint_on_manifest.py`: checkpoint evaluation utility.
 - `scripts/convert_tuhh_link_to_dataset3d.py`: public TUHH dataset conversion.
-- `scripts/build_field_label_registry.py`: reduced-field label registry builder.
 - `scripts/build_multiport_fieldlabel_expanded_index.py`: multi-port
   field-label index expansion.
 
