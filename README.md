@@ -1,6 +1,6 @@
 # SPhyR | Physics-Guided Framework for Layer-Resolved Internal-Field Reconstruction in Multilayer PCB Interconnects
 <img width="1774" height="887" alt="SPhyR多层互连电磁场重构架构图" src="https://github.com/user-attachments/assets/a44044ad-6648-4b48-8c21-f5d51f5c7332" />
-This repository contains the review-release implementation of **SPhyR**, a
+This repository contains the review-release implementation of SPhyR, a
 physics-guided framework for layer-resolved internal-field reconstruction in
 multilayer PCB interconnects  conditioned on known geometry, ports, material
 descriptors and multi-frequency S-parameters.
