@@ -56,42 +56,4 @@ pip install -r requirements.txt
 GPU execution is recommended for training. CPU execution is sufficient for
 import checks and small model construction.
 
-## Quick import check
 
-```bash
-python - <<'PY'
-from sphyr import TwoDThreeDInverseModel
-
-model = TwoDThreeDInverseModel(
-    max_target_dim=32,
-    max_layers=4,
-    token_dim=32,
-    transformer_heads=4,
-    transformer_layers=1,
-    hidden_dim=64,
-    prior_width=16,
-    prior_modes=4,
-    freq_embed_dim=16,
-    predict_s=True,
-)
-print(type(model).__name__)
-PY
-```
-
-## Reproducing reported training runs
-
-The complete research training entry point is available both at the repository
-root and under `scripts/`:
-
-```bash
-python train_2d3d_hybrid.py --help
-```
-
-The reported strong-constraint Diff-Link training configuration is recorded in:
-
-```text
-configs/launch_multiport_strong_port_material_20260520.ps1
-```
-
-Paths in the configuration file should be adjusted to the local locations of
-the TUHH datasets and generated CST reduced-field references.
